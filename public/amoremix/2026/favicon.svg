@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- One lit LED from the title: cyan dot with its glow, on the black panel. -->
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0.45" stop-color="#5FF4E0" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#5FF4E0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="#000"/>
+  <circle cx="16" cy="16" r="15" fill="url(#glow)"/>
+  <circle cx="16" cy="16" r="8.5" fill="#5FF4E0"/>
+</svg>

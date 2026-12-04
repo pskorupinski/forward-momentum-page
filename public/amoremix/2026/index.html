@@ -7,6 +7,19 @@
 <meta name="description" content="Twenty new tracks from 2026, ordered into a playlist that just flows. Listen on Tidal, YouTube, Spotify or Apple Music.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://www.skorupinski.com/amoremix/2026/">
+<link rel="icon" href="/amoremix/2026/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/amoremix/2026/favicon.png">
+<!-- link previews (absolute URLs: chat apps and social sites fetch these out of context) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.skorupinski.com/amoremix/2026/">
+<meta property="og:title" content="AmoRe:MIX 2026">
+<meta property="og:description" content="Twenty new tracks from 2026, ordered into a playlist that just flows. Listen on Tidal, YouTube, Spotify or Apple Music.">
+<meta property="og:image" content="https://www.skorupinski.com/amoremix/2026/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AmoRe:MIX 2026 lit up on an LED sign, above the Tidal, YouTube, Spotify and Apple Music logos">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600&display=swap" rel="stylesheet">
@@ -56,7 +69,7 @@
     position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
     overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
   }
-  :focus-visible { outline: 2px solid var(--led-2); outline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
   /* ---------- layout ---------- */
   .page {
@@ -274,7 +287,7 @@
 
     <div class="listen" id="listen">
       <!-- TODO R2: real playlist URLs -->
-      <ul class="services" aria-label="Listen on">
+      <ul class="services" role="list" aria-label="Listen on">
         <li><a class="svc" href="https://tidal.com/"><svg aria-hidden="true"><use href="#i-tidal"/></svg>Tidal</a></li>
         <li><a class="svc alt" href="https://www.youtube.com/"><svg aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a></li>
         <li><a class="svc alt" href="https://open.spotify.com/"><svg aria-hidden="true"><use href="#i-spotify"/></svg>Spotify</a></li>
@@ -282,7 +295,7 @@
       </ul>
     </div>
 
-    <ul class="legend" aria-label="Genres">
+    <ul class="legend" role="list" aria-label="Genres">
         <li class="g-rock">Rock, Pop Rock &amp; Songwriters</li>
         <li class="g-soul">Soul, R&amp;B &amp; Jazz</li>
         <li class="g-elec">Electronic, Dance &amp; Electro Pop</li>
@@ -292,7 +305,7 @@
 
   <section class="tracks" aria-labelledby="tracks-h">
     <h2 class="vh" id="tracks-h">Tracklist</h2>
-    <ol>
+    <ol role="list">
       <li class="g-orch"><span><span class="artist">Erland Cooper, Freya Goldmark &amp; BBC Scottish Symphony Orchestra</span> Dawn Chorus&nbsp;– I. Paradisaea&nbsp;– Andante<span class="vh"> (Orchestral)</span></span></li>
       <li class="g-rock"><span><span class="artist">Gang of Youths</span> Things Take Time<span class="vh"> (Rock, Pop Rock &amp; Songwriters)</span></span></li>
       <li class="g-soul"><span><span class="artist">Elmiene</span> Saviour<span class="vh"> (Soul, R&amp;B &amp; Jazz)</span></span></li>
