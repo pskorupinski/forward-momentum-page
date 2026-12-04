@@ -29,6 +29,16 @@ const ScrollToTop = () => {
   return null;
 };
 
+// Static pages in public/ (e.g. public/amoremix/2026/index.html) are served as files.
+// If the host doesn't resolve a folder URL to its index.html, public/404.html bounces
+// the request into this app; forward it to the real file instead of showing NotFound.
+const StaticPage = ({ file }: { file: string }) => {
+  useEffect(() => {
+    window.location.replace(file + window.location.search + window.location.hash);
+  }, [file]);
+  return null;
+};
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -50,6 +60,7 @@ const App = () => (
           <Route path="/case-studies/household-helper-ai-agent" element={<CaseStudies />} />
           <Route path="/reports/mwc-2025" element={<Reports />} />
           <Route path="/tools/product-discovery-tools-map" element={<Tools />} />
+          <Route path="/amoremix/2026" element={<StaticPage file="/amoremix/2026/index.html" />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
