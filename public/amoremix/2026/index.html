@@ -121,9 +121,10 @@
   }
   /* Each button sizes its content to its own width (cqw = 1% of the cell). */
   .services li { container-type: inline-size; }
-  /* Buttons alternate the title's two LED colours (checkerboard in the 2×2). */
+  /* The 2×2 buttons alternate the title's two LED colours (checkerboard).
+     The phone dock shows once the title is scrolled away, so it stays all cyan. */
   .svc, .dock a { --btn: var(--led-1); }
-  .svc.alt, .dock a.alt { --btn: var(--led-2); }
+  .svc.alt { --btn: var(--led-2); }
   .svc {
     display: flex;
     flex-direction: column;
@@ -318,8 +319,8 @@
 
 <nav class="dock" id="dock" aria-label="Listen on" inert>
   <a href="https://tidal.com/"><svg aria-hidden="true"><use href="#i-tidal"/></svg>Tidal</a>
-  <a class="alt" href="https://www.youtube.com/"><svg aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a>
-  <a class="alt" href="https://open.spotify.com/"><svg aria-hidden="true"><use href="#i-spotify"/></svg>Spotify</a>
+  <a href="https://www.youtube.com/"><svg aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a>
+  <a href="https://open.spotify.com/"><svg aria-hidden="true"><use href="#i-spotify"/></svg>Spotify</a>
   <a href="https://music.apple.com/"><svg aria-hidden="true"><use href="#i-applemusic"/></svg>Apple Music</a>
 </nav>
 
